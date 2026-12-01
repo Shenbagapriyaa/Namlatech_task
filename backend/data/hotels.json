@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Marina Bay Residency",
+    "description": "Beachfront business hotel located a short walk from Marina Beach. Offers sea-facing rooms, complimentary breakfast, high-speed Wi-Fi, and a rooftop cafe.",
+    "image_path": "/uploads/marina-bay.svg",
+    "latitude": 13.05,
+    "longitude": 80.2824,
+    "price": 4200,
+    "created_at": "2026-11-18T09:15:00.000Z",
+    "updated_at": "2026-11-18T09:15:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "The Banyan Courtyard",
+    "description": "Quiet boutique stay tucked inside a restored heritage bungalow in Mylapore. Features an open courtyard garden, local South Indian dining, and spacious suites.",
+    "image_path": "/uploads/banyan-courtyard.svg",
+    "latitude": 13.0338,
+    "longitude": 80.2687,
+    "price": 5800,
+    "created_at": "2026-11-19T11:30:00.000Z",
+    "updated_at": "2026-11-19T11:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Nilgiri Mist Retreat",
+    "description": "Hilltop cottage resort overlooking tea estates in Coonoor. Ideal for weekend getaways with fireplace lounges, guided nature walks, and misty valley balconies.",
+    "image_path": "/uploads/nilgiri-mist.svg",
+    "latitude": 11.353,
+    "longitude": 76.7959,
+    "price": 6500,
+    "created_at": "2026-11-20T08:45:00.000Z",
+    "updated_at": "2026-11-20T08:45:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Parkside Express Inn",
+    "description": "Clean, practical transit hotel near Central Railway Station. Well suited for solo travellers and short work trips with 24-hour check-in and express laundry.",
+    "image_path": "/uploads/parkside-express.svg",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "price": 2400,
+    "created_at": "2026-11-21T14:10:00.000Z",
+    "updated_at": "2026-11-21T14:10:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Varkala Cliff House",
+    "description": "Coastal cliffside stay overlooking the Arabian Sea. Includes airy wooden decks, yoga morning sessions, fresh seafood kitchen, and direct stairs to the beach.",
+    "image_path": "/uploads/varkala-cliff.svg",
+    "latitude": 8.7379,
+    "longitude": 76.7163,
+    "price": 4900,
+    "created_at": "2026-11-22T10:05:00.000Z",
+    "updated_at": "2026-11-22T10:05:00.000Z"
+  },
+  {
+    "id": 6,
+    "title": "Deccan Heritage Suites",
+    "description": "Contemporary executive suites in Banjara Hills with meeting lounges, fitness studio, airport shuttle service, and quiet soundproof rooms.",
+    "image_path": "/uploads/deccan-heritage.svg",
+    "latitude": 17.4156,
+    "longitude": 78.4347,
+    "price": 7200,
+    "created_at": "2026-11-23T16:20:00.000Z",
+    "updated_at": "2026-11-23T16:20:00.000Z"
+  },
+  {
+    "id": 7,
+    "title": "Pinewood Valley Lodge",
+    "description": "Cozy timber lodge in Kodaikanal surrounded by pine groves. Offers bonfire evenings, bicycle rentals, home-style meals, and panoramic sunrise views.",
+    "image_path": "/uploads/pinewood-valley.svg",
+    "latitude": 10.2381,
+    "longitude": 77.4892,
+    "price": 3800,
+    "created_at": "2026-11-24T12:00:00.000Z",
+    "updated_at": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "title": "Fort Kochi Harbour View",
+    "description": "Restored colonial waterfront hotel facing the Chinese fishing nets. Features antique teak furniture, art gallery lobby, and sunset harbour cruises.",
+    "image_path": "/uploads/fort-kochi.svg",
+    "latitude": 9.9658,
+    "longitude": 76.2421,
+    "price": 8600,
+    "created_at": "2026-11-25T09:50:00.000Z",
+    "updated_at": "2026-12-01T16:33:39.015Z"
+  },
+  {
+    "id": 9,
+    "title": "Zenzi residency",
+    "description": "It has good ligth settings and surrounding environment feels so fresh",
+    "image_path": "/uploads/screenshot-2026-10-05-160146-1796143412321-133855.png",
+    "latitude": 13.05,
+    "longitude": 80.2428,
+    "price": 5200,
+    "created_at": "2026-12-01T16:43:32.336Z",
+    "updated_at": "2026-12-01T16:43:32.336Z"
+  }
+]

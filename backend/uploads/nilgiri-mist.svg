@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#caf0f8"/>
+  <polygon points="0,310 180,140 360,310" fill="#52b788"/>
+  <polygon points="220,310 430,120 640,310" fill="#40916c"/>
+  <rect y="300" width="640" height="120" fill="#2d6a4f"/>
+  <polygon points="220,210 320,150 420,210" fill="#7f4f24"/>
+  <rect x="238" y="210" width="164" height="90" fill="#fefae0"/>
+  <rect x="260" y="232" width="36" height="30" fill="#ffd166"/>
+  <rect x="344" y="232" width="36" height="30" fill="#ffd166"/>
+  <rect x="305" y="245" width="30" height="55" fill="#9c6644"/>
+  <text x="24" y="392" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">Nilgiri Mist Retreat - Coonoor</text>
+</svg>
